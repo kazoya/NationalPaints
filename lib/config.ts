@@ -28,6 +28,11 @@ export const siteConfig = {
   hoursAr: "ساعات الدوام الداخلي غير منشورة على الموقع",
   addressAr: "الأردن والمنطقة",
   promiseAr: "مطابقة مواصفة مشروع لا تُرسل كعرض نهائي إلا بعد اعتمادك",
+  engine: "مشاريع مقاولات",
+  gap: "الموقع العالمي ثقيل الخطوط. بطاقة المهندس بلا بريد — نستخدم الهاتف من الإكسل فقط.",
+  industry: "دهانات مشاريع ومقاولات",
+  hero: "المهندس يريد دهاناً يطابق المواصفة لا كتالوج ألوان. المنصة تقترح وأنت تعتمد",
+  websiteHost: "nationalpaints.com",
   developer: { nameAr: "م. صهيب الصالح", phone: "962787523192", prefill: "NationalPaints" },
 } as const;
 export function getDiscoveryFormUrl(): string { return readPublic("NEXT_PUBLIC_DISCOVERY_FORM_URL"); }
